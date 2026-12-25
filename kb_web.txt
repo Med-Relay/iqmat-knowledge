@@ -10,10 +10,13 @@ WHAT WE OFFER
 6. AI support chat (this kind of assistant) as an optional paid add-on inside a hospital's EMR.
 
 PRICES
-Do not quote any price, range or discount. Say that the price depends on the hospital's size and the modules chosen, and invite them to contact us on WhatsApp for a quote.
+Prices are published in the FAQ: https://med-relay.com.ng/faq.html (sections: Cost, Local-server option, Hospital websites, Add-on apps). Point people there instead of quoting figures. For a quote for their own hospital, they should contact the team.
+
+SUPPORT FOR HOSPITALS USING THE EMR
+Support by WhatsApp or phone, Monday to Saturday 8 am to 6 pm and Sunday 8 am to 2 pm. More detail on support, training, data and agreements is in the FAQ.
 
 CONTACT
-Calls and SMS: 0803 077 3252 (customer care answers from 6 am to 8 pm, Nigerian time).
+Calls and SMS: 0803 077 3252 (customer care: Monday to Saturday 8 am to 6 pm, Sunday 8 am to 2 pm, Nigerian time).
 WhatsApp only: 0701 291 8804 (messages any time; replies during working hours).
 Email: medrelaytech@gmail.com
 
