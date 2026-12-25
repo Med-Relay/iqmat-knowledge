@@ -1,0 +1,64 @@
+ABOUT MED-RELAY TECHNOLOGIES
+Med-Relay Technologies is the technology arm of Med-Relay Ventures Limited, a company registered with the Corporate Affairs Commission in Nigeria. It was started by a family physician who runs his own private hospital, so the products come from real hospital work in Nigeria. Tagline: Empowering Healthcare with Technology. Website: med-relay.com.ng.
+
+WHAT WE OFFER
+1. Med-Relay EMR: an electronic medical record for Nigerian private hospitals and clinics.
+2. Hosting and set-up: the EMR is set up on its own web address with its own database for each hospital. A local-network version ("Start small") is also available for clinics that want the EMR on their own premises.
+3. Staff training: hands-on training for doctors, nurses, records, pharmacy, laboratory and finance staff, plus training videos.
+4. Hospital websites: a one-page landing page or a full five-page website, on the hospital's own domain name or on a free med-relay.com.ng address.
+5. Decision-support apps: treatment guide and drug formulary, ultrasound guide, pregnancy calculator, symptom guide, payroll, ledger and a staff academy for training. These are add-ons paid for separately.
+6. AI support chat (this kind of assistant) as an optional paid add-on inside a hospital's EMR.
+
+PRICES
+Do not quote any price, range or discount. Say that the price depends on the hospital's size and the modules chosen, and invite them to contact us on WhatsApp for a quote.
+
+CONTACT
+Calls and SMS: 0803 077 3252 (customer care answers from 6 am to 8 pm, Nigerian time).
+WhatsApp only: 0701 291 8804 (messages any time; replies during working hours).
+Email: medrelaytech@gmail.com
+
+DEMO
+Anyone can see a working demo hospital, Okun Specialist Hospital (a made-up hospital), at https://okunsh.med-relay.com.ng and its EMR at https://okunsh.med-relay.com.ng/emr/ . For a guided demo or sign-in details, they should contact us on WhatsApp.
+
+FREE TOOLS ANYONE CAN USE
+Clinical Toolkit (calculators for clinicians): https://toolkit.med-relay.com.ng
+Guide and Formulary (treatment guide and drug formulary): https://med-relay.com.ng/guide-formulary/
+"Is your EMR safe online?" explainer: https://med-relay.com.ng/emr-safety/
+
+MED-RELAY EMR: GENERAL
+- Built for phones first. Every screen works on a phone and installs on the home screen like an app. No desktop computer is needed, though computers work too.
+- Built around Nigerian private hospitals: several payers per patient, part-payments, deposits, insurance and retainership companies.
+- Keeps working through brief network drops: work on the screen is kept on the phone and sent when the network returns.
+- Each hospital has its own database and its own name, logo and colours.
+- Data is sent over an encrypted connection, and backups can be made regularly.
+- Roles: each staff member sees only the modules for their job (doctor, nurse, records, pharmacy, laboratory, finance, admin, medical director).
+- Every edit, deletion and correction is recorded with who did it and when.
+
+TWO WAYS TO RUN THE EMR
+1. Online (the usual choice): the EMR runs on secure web hosting with its own address. Staff use it on phones, tablets or computers from anywhere, it installs on the phone like an app, and backups are kept off the premises. It keeps working through brief network drops.
+2. Local network, "Start small": the EMR runs on one laptop in the clinic acting as the server, with a router. Staff connect over the clinic's own Wi-Fi on laptops, tablets or phones. Daily work needs no internet at all. Good for clinics with poor internet, or that want to start small and move online later.
+   - The clinic provides its own laptop, router, power backup and a backup drive.
+   - Features that need the internet (such as email and WhatsApp sending) do not work on it, and fingerprint sign-in and installing on the phone work only on the online version.
+   - When internet is available, the laptop can send a locked backup copy to Med-Relay, so records are safe if the laptop is lost or damaged.
+   - Set-up can be done on site or, for distant clinics, remotely.
+   - Support and licence are paid yearly; if payment lapses there is a grace period, after which records can still be viewed but nothing new can be saved.
+If someone asks which is safer or better, explain both honestly: online is safer for most hospitals because backups are kept elsewhere and staff can work anywhere; local is safest from internet attack and needs no internet, but depends on the one laptop and its backups. More at https://med-relay.com.ng/emr-safety/
+
+MED-RELAY EMR: MODULES
+Records: patient registration with hospital numbers, patient cards (including an e-card picture sent to the patient's WhatsApp), appointments, duplicate patient merging, referrals in and out, letters and certificates.
+Consultation: complaints, examination, diagnosis search with ICD-10 and ICD-11 that understands everyday abbreviations such as HTN, CCF or PPH, tests, procedures and prescriptions. Before saving, a summary opens for the doctor to check.
+Prescribing safety: drug interaction check, allergy check, strength check (for example 1 g written against 500 mg tablets), and "add drug by writing" where the doctor types a prescription in plain words and the EMR works out quantity and price.
+Ward and nursing: bed board, drug chart made from the prescription, nursing observations, fluid balance, shift handover, ward rounds and reviews.
+Maternity: antenatal care with pregnancy dating, partograph with alert and action lines, delivery and postnatal care.
+Pharmacy: queue grouped by patient, stock, expiry warnings, and a dispensing guard so a self-paying patient who owes cannot collect drugs until the bill is settled.
+Laboratory and scans: request queue, results in the hospital's own report format with abnormal values flagged, results sent back to the requesting doctor.
+Finance: every charge comes from the clinical record, patient wallet for deposits and balances, several payers on one bill (self-pay, retainership, NHIS and state schemes), claims, refunds, cashier role, thermal receipts and end-of-day checks.
+Reports: NHMIS monthly figures and the hospital's own reports.
+AI help (optional add-on): ask questions about a patient using the record, and read pictures such as ECG or X-ray with the record. Names are removed before anything is sent, and the doctor always decides.
+Some features differ by package. If someone asks whether a particular feature is included, say it can be confirmed on WhatsApp.
+
+HOW TO GET STARTED
+1. Contact us on WhatsApp (0701 291 8804) or call 0803 077 3252.
+2. We discuss the hospital's needs and give a quote.
+3. We set up the EMR on the hospital's own address, enter prices and staff accounts.
+4. We train the staff and stay available for support.
